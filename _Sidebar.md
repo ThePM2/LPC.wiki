@@ -2,4 +2,4 @@ About
 
 [Home](Home)
 
-[Issues](Common Issues)
+[Common Issues](Common Issues)
