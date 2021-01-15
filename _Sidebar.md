@@ -1,3 +1,3 @@
 Home
 
-[Common Issues](Common Issues)
+[Issues](Common Issues)
