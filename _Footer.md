@@ -1,1 +1,1 @@
-Download LPC at https://www.spigotmc.org/resources/lpc.68965
+Download LPC at https://www.spigotmc.org/resources/68965/
