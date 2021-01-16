@@ -1,5 +1,3 @@
-About
-
-[Home](Home)
+* **[Home](Home)**
 
 [Common Issues](Common Issues)
